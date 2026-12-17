@@ -1,0 +1,31 @@
+{
+  "name": "Stock Keeper Crossdocking — Dashboard Publik",
+  "short_name": "Dashboard CDC",
+  "description": "Pantauan live posisi cargo per blok dan tujuan gudang Crossdocking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#efeafd",
+  "theme_color": "#a9bcff",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
